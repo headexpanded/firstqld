@@ -1,0 +1,23 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	// Static site — no Worker script. Cloudflare serves the files in assets.directory.
+	// https://developers.cloudflare.com/workers/static-assets/
+	"name": "firstqld",
+	// Set this to today's date
+	"compatibility_date": "2026-12-09",
+	"compatibility_flags": ["nodejs_compat"],
+	"observability": {
+		"enabled": true,
+		"logs": {
+			"enabled": true,
+			"head_sampling_rate": 1
+		},
+		"traces": {
+			"enabled": true,
+			"head_sampling_rate": 0.01
+		}
+	},
+	"assets": {
+		"directory": "."
+	}
+}

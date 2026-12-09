@@ -1,38 +1,10 @@
-# First Queensland Media (firstqld)
+# First Queensland Media
 
-## Install the dependencies
+Coming-soon site for [firstqld.media](https://firstqld.media): `index.html`, `privacy.html`, `styles.css`, `main.js`, and `assets/`. Plain static files, no build.
 
-```bash
-pnpm install
-# or: yarn/npm/bun install
-```
-
-### Start the app in development mode (HMR, error reporting, etc.)
+Served by [Cloudflare Workers static assets](https://developers.cloudflare.com/workers/static-assets/). `wrangler.jsonc` sets `assets.directory` to the repository root and does not define a Worker script. `.assetsignore` publishes only the site files.
 
 ```bash
-quasar dev
+npx wrangler deploy --dry-run
+npx wrangler deploy
 ```
-
-### Format & Lint the files
-
-```bash
-pnpm run lint
-# or: yarn/npm/bun run lint
-```
-
-...or just check formatting & linting:
-
-```bash
-pnpm run lint:check
-# or: yarn/npm/bun run lint:check
-```
-
-### Build the app for production
-
-```bash
-quasar build
-```
-
-### Customize the configuration
-
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-file).
