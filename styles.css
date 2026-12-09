@@ -37,10 +37,10 @@ h1{
   font-size:clamp(2.1rem,1.4rem + 4.4vw,4.1rem); line-height:1.04; letter-spacing:-.025em;
   font-weight:700; margin:0 0 1.4rem; max-width:18ch; text-wrap:balance;
 }
-.lede{max-width:34ch;color:var(--muted);margin:0 0 1rem;text-wrap:pretty}
+.lede{max-width:60ch;color:var(--muted);margin:0 0 1rem;text-wrap:pretty}
 .lede--quiet{color:var(--paper);margin-bottom:2.2rem}
 
-.signup{max-width:34rem}
+.signup{max-width:40rem}
 .field{display:flex;gap:.5rem;flex-wrap:wrap}
 input[type=email]{
   flex:1 1 15rem; min-width:0; font:inherit; font-size:1rem;
