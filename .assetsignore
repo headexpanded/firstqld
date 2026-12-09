@@ -1,0 +1,34 @@
+# Publish only the public site. Gitignore syntax:
+# https://developers.cloudflare.com/workers/static-assets/binding/#ignoring-assets
+*
+!index.html
+!privacy.html
+!styles.css
+!main.js
+!assets/
+!assets/**
+
+# Junk inside the public tree, plus the files Wrangler excludes when the
+# project root is the assets directory. .assetsignore, _redirects, and
+# _headers are excluded by Wrangler itself.
+.DS_Store
+.wrangler
+.dev.vars*
+.env*
+/_worker.js
+/_routes.json
+/functions
+node_modules
+.git
+.npmrc
+.gitignore
+README.md
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+package.json
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+bun.lock
+bun.lockb
