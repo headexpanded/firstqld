@@ -19,5 +19,7 @@
 	},
 	"assets": {
 		"directory": "."
-	}
+	},
+	// Required by `wrangler preview` on non-production branches. Assets stay at the top level.
+	"previews": {}
 }
